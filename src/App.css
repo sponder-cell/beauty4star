@@ -155,6 +155,15 @@ nav button{
 .swiper-slide{
   margin: 0 100px;
 }
+.swiper {
+  width: 100%;
+  overflow: visible; /* prevents clipping */
+}
+
+.swiper-slide {
+  width: auto; /* allows Swiper to calculate slide width correctly */
+  flex-shrink: 0;
+}
 
 #trust{
   padding:50px 10px;
