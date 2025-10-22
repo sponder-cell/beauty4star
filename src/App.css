@@ -1,0 +1,567 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&family=Condiment&display=swap');
+
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: #F3E5D8;
+  font-family: "poppins";
+}
+span{
+  font-family: "condiment";
+}
+.logo{
+  font-size: 2rem;
+  line-height: 80px;
+  margin-left: 10px;
+}
+nav ul{
+  float: right;
+  margin-right:90px;
+
+}
+nav ul li{
+  display: inline-block;
+  line-height: 80px;
+  margin: 0 40px;
+  list-style: none;
+}
+nav ul li a{
+  color: black;
+  text-decoration: none;
+  font-size: 1.2rem;
+   /* color: #3E3E3E */
+   color: whitesmoke;
+}
+nav button{
+  padding: 9px;
+  font-size: 1rem;
+  background: transparent;
+  border-radius: 10px;
+  color: white;
+  position: absolute;
+    border-color: white;
+
+  right: 10px;
+  top: 20px;
+}
+.menu{
+  position: absolute;
+  right: 10px;
+  top: 15px;
+  font-size: 60px;
+  display: none;
+
+  cursor: pointer;
+}
+
+#home{
+  background-image: url(/home-bg.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+    position: relative;
+    /* color: #3E3E3E; */
+    color: white;
+    margin: 10px;
+    border-radius: 10px;
+    font-weight: 1000;
+
+}
+.home{
+  padding: 320px 20px 20px 20px;
+}
+.home-intro h1{
+  width: 50%;
+  font-size: 3.5rem;
+   font-family: 'Playfair Display', serif;
+}
+.home-button{
+  position: absolute;
+  right: 20px;
+  bottom: 30px;
+  width:20%;
+  text-align: center;
+}
+.home-button button{
+  padding: 9px;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  background-color: white;
+  color: black;
+  border: none;
+}
+.home-button p{
+  margin-bottom: 15px;
+}
+
+
+
+#about{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 40px 15px;
+}
+
+.about-intro p{
+  margin-top: 30px;
+  width:50%;
+}
+.about-intro h3{
+  font-size: 1.5rem;
+  font-weight: 800;
+   font-family: 'Playfair Display', serif;
+}
+
+.about-text p{
+  font-size: 1.2rem;
+}
+
+
+#services{
+  padding: 40px 10px;
+  background-color: white;
+}
+.services-intro{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.services-hd h3{
+  font-size: 3rem;
+   font-family: 'Playfair Display', serif;
+}
+.services-text p{
+  width:50%;
+  margin-left: 310px;
+}
+.carousel-content{
+  text-align: center;
+  margin-top: 30px;
+}
+.carousel-content img{
+  width:400px;
+  border-radius: 50%;
+  text-align: center;
+
+}
+.carousel-content p{
+  font-size: 1.2rem;
+  margin-left: 50px;
+}
+.swiper-slide{
+  margin: 0 100px;
+}
+
+#trust{
+  padding:50px 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.trust-text h3{
+  font-size: 3rem;
+  margin-bottom: 10px;
+   font-family: 'Playfair Display', serif;
+}
+
+.trust-img{
+  width:100%;
+}
+.trust-img img{
+  width:700px;
+  height:500px;
+  border-radius: 10px;
+}
+.trust-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 20px;
+}
+.trust-card{
+  background-color: white;
+  padding:20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.17);
+
+}
+.trust-card .icon-div {
+  background-color: #D4AF37; /* Gold Champagne from your palette */
+  padding: 18px; /* Increase this value for more space */
+  border-radius: 50%; /* Makes it circular */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem; /* Adds spacing below the icon */
+}
+.trust-icon {
+  color: white; /* Or #FFFFFF for contrast */
+  font-size: 1.6rem; /* Adjust icon size */
+}
+
+
+#gallery{
+  padding: 40px 10px;
+  text-align: center;
+  background-color: white;
+
+}
+.gallery-intro h3{
+  font-size: 3rem;
+   font-family: 'Playfair Display', serif;
+}
+.gallery-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 0 50px;
+  margin-top: 30px;
+}
+.gallery-img{
+  width:100%;
+}
+.gallery-img img{
+  width:400px;
+  border-radius: 10px;
+}
+.gallery-img img:hover{
+  transform: translateY(-10px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.17);
+
+
+}
+.gallery-button{
+  margin-top: 30px;
+}
+.gallery-button button{
+  padding: 10px;
+  border-radius: 10px;
+  background: transparent;
+  font-size: 1.2rem;
+  border-color: #D4AF37;
+  cursor: pointer;
+  width:50%;
+}
+.gallery-button button:hover{
+  background-color: #D4AF37;
+  color: white;
+  border: none;
+}
+
+#testimonial{
+  text-align: center;
+  padding: 70px 10px;
+  background-color: white;
+}
+.testimonial-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+  margin: 40px 0;
+}
+hr{
+  background-color: #D4AF37;
+  color: #D4AF37;
+  border-color: #D4AF37;
+}
+.testimonial-card{
+  text-align: left;
+  background-color: #F3E5D8;
+  padding: 20px;
+  border-radius: 10px;
+}
+.testimonial-intro h3{
+  font-size: 3rem;
+   font-family: 'Playfair Display', serif;
+}
+.info{
+  margin: 30px 0;
+}
+.testimonial-img-div img{
+  width:50px;
+  border-radius: 50%;
+  float: left;
+  margin-right: 10px;
+}
+.quote{
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+
+#cta{
+  background: url(/cta.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 150px 20px;
+  text-align: center;
+}
+#cta h3{
+  font-size: 3rem;
+   font-family: 'Playfair Display', serif;
+}
+.cta-buttons{
+  margin-top: 30px;
+}
+.appointment{
+   background-color: #D4AF37;
+  color: white;
+  border: none;
+  padding: 0.9rem 1.8rem;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-right: 5px;
+}
+.appointment{
+    background-color: #b8952f;
+}.call-us:hover{
+   background-color: #D4AF37;
+  color: white;
+}
+.call-us{
+ 
+  border: 2px solid #D4AF37;
+  color: #D4AF37;
+  background: transparent;
+  padding: 0.9rem 1.8rem;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+
+
+.footer {
+  background-color: #3E3E3E; /* Charcoal */
+  color: #F3E5D8; /* Warm Beige text */
+  padding: 4rem 2rem 2rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 3rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 2rem;
+}
+
+.footer-brand h3 {
+  font-family: 'Playfair Display', serif;
+  color: #D4AF37; /* Gold Accent */
+  font-size: 1.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.footer-brand p {
+  color: #F8D7DA; /* Blush tone */
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.footer-links h4,
+.footer-contact h4 {
+  color: #D4AF37;
+  margin-bottom: 1rem;
+  font-family: 'Playfair Display', serif;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-links a {
+  color: #F3E5D8;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #D4AF37;
+}
+
+.footer-contact a {
+  color: #F3E5D8;
+  text-decoration: none;
+}
+
+.footer-contact a:hover {
+  color: #D4AF37;
+}
+
+.footer-socials {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.footer-socials a {
+  color: #D4AF37;
+  font-size: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.footer-socials a:hover {
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  color: #F3E5D8;
+  font-size: 0.9rem;
+}
+
+
+
+
+@media screen and (max-width:1024px) {
+
+  html, body{
+    overflow-x: hidden;
+  }
+  .menu{
+    display: block;
+  }
+
+  nav ul{
+    position: fixed;
+    background-color: #F3E5D8;
+    width:100%;
+    height: 100vh;
+    text-align: center;
+    transition: all 0.4s ease-in-out;
+    transform: translateY(-1000px);
+  }
+
+  nav ul li{
+    display: block;
+  }
+   nav ul li a{
+    color: #3E3E3E;
+   }
+  nav button{
+  padding: 9px;
+  font-size: 1rem;
+  background: transparent;
+  border-radius: 10px;
+  color: black;
+  position:initial;
+  right: 10px;
+  top: 20px;
+  width:100%;
+}
+ul.responsive{
+  transform: translateY(0);
+}
+
+.home-intro h1{
+  width: initial;
+  font-size: 2rem;
+   font-family: 'Playfair Display', serif;
+}
+.home-button{
+  position:initial;
+  width:initial;
+  margin-top: 20px;
+  text-align: left;
+}
+
+.home{
+  padding: 200px 20px;
+}
+#about{
+  display: block;
+  padding: 40px 15px;
+}
+.about-intro p{
+  margin-top: 30px;
+  width:initial;
+}
+
+.about-intro h3{
+  font-size: 2rem;
+  font-weight: 800;
+   font-family: 'Playfair Display', serif;
+}
+
+
+.services-intro{
+  display: block;
+  grid-template-columns: 1fr 1fr;
+}
+.services-hd h3{
+  font-size: 2rem;
+   font-family: 'Playfair Display', serif;
+   margin: 20px 0;
+}
+.services-text p{
+  width:initial;
+  margin-left: initial;
+}
+#services{
+}
+.carousel-content img{
+  width:190px;
+  border-radius: 50%;
+  text-align: center;
+
+}
+.carousel-content p{
+  font-size: 1.2rem;
+  margin-left: initial;
+}
+
+#trust{
+  display: block;
+}
+.trust-img img{
+  width:100vw;
+  height:initial;
+  border-radius: 10px;
+}
+.trust-text h3{
+  font-size: 2rem;
+  margin: 30px 0;
+}
+
+
+.gallery-intro h3{
+  font-size: 2rem;
+   font-family: 'Playfair Display', serif;
+}
+.gallery-grid{
+  display: block;
+  padding: 10px;
+  margin-top: 30px;
+}
+.gallery-img{
+  margin: 10px 0;
+}
+.gallery-img img{
+  width:350px;
+}
+
+
+
+.testimonial-grid{
+  display: block;
+  margin: 40px 0;
+}
+
+.testimonial-card{
+  margin: 15px 0;
+}
+
+}
