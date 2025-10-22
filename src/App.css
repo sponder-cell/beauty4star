@@ -9,6 +9,7 @@
 body{
   background-color: #F3E5D8;
   font-family: "poppins";
+  scroll-behavior: smooth;
 }
 span{
   font-family: "condiment";
@@ -20,7 +21,7 @@ span{
 }
 nav ul{
   float: right;
-  margin-right:90px;
+  margin-right:100px;
 
 }
 nav ul li{
@@ -45,7 +46,7 @@ nav button{
   position: absolute;
     border-color: white;
 
-  right: 10px;
+  right: 0px;
   top: 20px;
 }
 .menu{
@@ -452,6 +453,7 @@ hr{
     text-align: center;
     transition: all 0.4s ease-in-out;
     transform: translateY(-1000px);
+    z-index:1000;
   }
 
   nav ul li{

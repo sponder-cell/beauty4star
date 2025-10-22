@@ -1,8 +1,11 @@
 import './App.css'
 import { RiMenu3Line } from "react-icons/ri";
-import React, { useRef, useState } from 'react';
+import { useRef, useEffect } from 'react';
 // Import Swiper React components
 import { Swiper, SwiperSlide } from 'swiper/react';
+
+import AOS from "aos";
+import "aos/dist/aos.css";
 
 // Import Swiper styles
 import 'swiper/css';
@@ -15,7 +18,19 @@ import { FaPersonBurst } from "react-icons/fa6";
 import { FaQuoteRight } from "react-icons/fa6";
 
 
+
+
 function App() {
+
+    useEffect(() => {
+
+    AOS.init({
+      duration:1500,
+      once:false
+    });
+  }, []);
+  
+
 
   const showRef = useRef(null)
 
@@ -32,27 +47,29 @@ function App() {
 
     <section id="home">
       <nav>
-        <labe className="logo">Beauty4star</labe>
+        <label data-aos ="fade-right" className="logo">Beauty4star</label>
         <ul ref={showRef}>
-          <li><a onClick={closeNav} href="">Home</a></li>
-          <li><a onClick={closeNav} href="">About</a></li>
-          <li><a onClick={closeNav} href="">Services</a></li>
-          <li><a onClick={closeNav} href="">Gallery</a></li>
-          <li><a onClick={closeNav} href="">Testimonial</a></li>
-          <li><a onClick={closeNav} href="">Contact</a></li>
-          <button>Book Now</button>
+          <li><a onClick={closeNav} href="#home">Home</a></li>
+          <li><a onClick={closeNav} href="#about">About</a></li>
+          <li><a onClick={closeNav} href="#services">Services</a></li>
+          <li><a onClick={closeNav} href="#gallery">Gallery</a></li>
+          <li><a onClick={closeNav} href="#testimonial">Testimonial</a></li>
+          <li><a onClick={closeNav} href="contact">Contact</a></li>
+                            <button>Book Now</button>
+
         </ul>
+
         <RiMenu3Line onClick={showNav} className='menu' />
       </nav>
 
 
 
       <div className="home">
-        <div className='home-intro'>
+        <div data-aos ="fade-right" className='home-intro'>
         <h1>Glow From Within — Experience the Art of <span>Beauty and Relaxation</span></h1>
         </div>
 
-        <div className="home-button">
+        <div data-aos ="fade-left" className="home-button">
                   <p>Indulge in premium treatments and soothing rituals designed to refresh your body, mind, and spirit.</p>
 
           <button>View Our Services</button>
@@ -62,11 +79,11 @@ function App() {
     </section>
 
     <section id='about'>
-      <div className="about-intro">
+      <div data-aos ="fade-up" className="about-intro">
         <h3><span>About</span> Us</h3>
         <p>Treat Yourself To The Gift Of Wellness With Soothing Treatments That Quiet Your Mind And Nurture Your Body</p>
       </div>
-      <div className='about-text'>
+      <div data-aos ="fade-up" className='about-text'>
         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsum dolores autem veritatis quos, provident, libero accusantium obcaecati quisquam porro saepe eum nemo odit blanditiis, quo illum temporibus aperiam harum consectetur. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Suscipit, porro non velit natus possimus corrupti debitis blanditiis unde obcaecati molestiae quibusdam adipisci aliquid sed asperiores ab laudantium qui error labore?</p>
 
       </div>
@@ -75,11 +92,11 @@ function App() {
 
     <section id="services">
       <div className="services-intro">
-        <div className='services-hd'>
+        <div data-aos ="fade-up" className='services-hd'>
       <h3>Our <span>Top Services</span></h3>
         </div>
 
-        <div className='services-text'>
+        <div data-aos ="fade-up" className='services-text'>
           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda, facilis id? Facere numquam perspiciatis temporibus veniam dolorum dolor? Ab, earum labore magnam voluptatum excepturi eligendi omnis. Eius aperiam nam id?</p>
         </div>
       </div>
@@ -151,11 +168,11 @@ function App() {
     </section>
 
     <section id="trust">
-      <div className='trust-img'>
+      <div data-aos ="fade-right" className='trust-img'>
         <img src="expertise-img.jpg" alt="" />
       </div>
 
-      <div className='trust-text'>
+      <div data-aos ="fade-left" className='trust-text'>
         <h3>The Essence of <span>Our Craft</span></h3>
         <p>We don’t just perform treatments — we create experiences.
 From the scent of our oils to the touch of our hands, every detail is chosen to help you reconnect with your natural beauty.</p>
@@ -202,7 +219,7 @@ From the scent of our oils to the touch of our hands, every detail is chosen to 
     </section>
 
     <section id="gallery">
-      <div className='gallery-intro'>
+      <div data-aos ="fade-up" className='gallery-intro'>
         <h3>A Glimpse <span>Into Calm</span></h3>
         <p>Step inside our space — where beauty meets serenity.</p>
       </div>
@@ -226,13 +243,13 @@ From the scent of our oils to the touch of our hands, every detail is chosen to 
 <hr />
 
     <section id="testimonial">
-      <div className='testimonial-intro'>
+      <div data-aos ="fade-up" className='testimonial-intro'>
         <h3>What <span>Our Clients</span> Say</h3>
         <p>Real experiences from guests who found their glow</p>
       </div>
 
       <div className="testimonial-grid">
-        <div className='testimonial-card'>
+        <div data-aos ="fade-up" className='testimonial-card'>
           <FaQuoteRight className='quote' />
           <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur magni fugit iusto explicabo perspiciatis praesentium, et iure maxime dolore commodi veniam voluptate! Nihil similique dolorem eveniet! Beatae eum culpa laboriosam.</p>
 
@@ -252,7 +269,7 @@ From the scent of our oils to the touch of our hands, every detail is chosen to 
         </div>
 
 
-        <div className='testimonial-card'>
+        <div data-aos ="fade-up" className='testimonial-card'>
           <FaQuoteRight className='quote' />
           <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur magni fugit iusto explicabo perspiciatis praesentium, et iure maxime dolore commodi veniam voluptate! Nihil similique dolorem eveniet! Beatae eum culpa laboriosam.</p>
 
@@ -272,7 +289,7 @@ From the scent of our oils to the touch of our hands, every detail is chosen to 
         </div>
 
 
-        <div className='testimonial-card'>
+        <div data-aos ="fade-up" className='testimonial-card'>
           <FaQuoteRight className='quote' />
           <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur magni fugit iusto explicabo perspiciatis praesentium, et iure maxime dolore commodi veniam voluptate! Nihil similique dolorem eveniet! Beatae eum culpa laboriosam.</p>
 
